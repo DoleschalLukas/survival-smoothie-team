@@ -1,1 +1,1 @@
-2x Bananas
+A handful of Blueberries
